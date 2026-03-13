@@ -6,50 +6,23 @@ The application helps users practice technical questions from different topics l
 
 The app provides an interactive quiz interface where users can select a topic, answer multiple-choice questions, and view their results instantly.
 
-This project demonstrates **clean architecture, state management using BLoC, and modern UI design in Flutter**.
+### The app demonstrates
+- Clean Architecture
+- BLoC State Management
+- Interactive Quiz UI
+- Result Evaluation System
 
 ---
 
-## 📱 App Screens
+## 📱 Screenshots
 
-### 🚀 Start Screen
-<img src="start_quiz.jpg" width="250"/>
+| Start Screen | Topic Selection | Correct Answer |
+|--------------|----------------|----------------|
+| <img src="start_quiz.jpg" width="250"/> | <img src="choose_quiz.jpg" width="250"/> | <img src="correct_quiz.jpg" width="250"/> |
 
----
-
-### 📚 Topic Selection
-<img src="choose_quiz.jpg" width="250"/>
-
-Users can select a topic such as:
-
-- Flutter
-- Android
-- iOS
-
----
-
-### ❓ Quiz Question
-
-| Correct Answer | Wrong Answer |
-|---------------|--------------|
-| <img src="correct_quiz.jpg" width="250"/> | <img src="wrong_quiz.jpg" width="250"/> |
-
-The app provides visual feedback:
-
-- ✅ Green highlight for correct answer  
-- ❌ Red highlight for wrong answer  
-
----
-
-### 🏆 Result Screen
-<img src="result_quiz.jpg" width="250"/>
-
-After completing the quiz, users can see:
-
-- Total score
-- Correct answers
-- Result indicator
-- Option to play again
+| Wrong Answer | Result Screen |
+|--------------|---------------|
+| <img src="wrong_quiz.jpg" width="250"/> | <img src="result_quiz.jpg" width="250"/> |
 
 ---
 
@@ -71,8 +44,7 @@ After completing the quiz, users can see:
 
 The project follows **BLoC (Business Logic Component)** architecture to separate **UI from business logic**.
 
-Benefits of using **BLoC**:
-
+### Advantages
 - Clean and maintainable code
 - Better state management
 - Scalable application structure
@@ -84,5 +56,5 @@ Benefits of using **BLoC**:
 
 - Flutter
 - Dart
-- BLoC (`flutter_bloc`)
+- BLoC (flutter_bloc)
 - Material UI
